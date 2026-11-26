@@ -37,4 +37,3 @@ A search through the archives to May 1964 uncovered the article entitled, ‘Who
 
 In the 1989 Thanet Times story about its theft, Mrs Smith said the original sketch was ‘sepia line-and-wash’. The Dickensian’s copy and therefore the one now hanging in Dickens House Museum is monochrome. So, using the power of my computer’s image editing software, I bring you . . . the pen-and-ink sketch with its original sepia wash. 
 
-{% include embed/image.html src="" aspect="1.435" caption="A computer reproduction of Eleanor Christian’s stolen sepia-wash sketch of Dickens confronting an insolent stalker at the Ranelagh pleasure gardens St Peter’s, 1840" attribution="" %}
