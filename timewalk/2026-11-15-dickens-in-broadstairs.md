@@ -1,6 +1,6 @@
 ---
-title: Ken’s Corner: The only known image of Charles Dickens in Broadstairs 
-description: Here Ken reveals the remarkable story of a unique pen-and-ink sketch of Charles Dickens and friends on a night out in Broadstairs, the mysterious donor who left it at the town’s Dickens House (now a museum) and its subsequent theft and miraculous (sort of) restoration.
+title: The only known image of Charles Dickens in Broadstairs 
+description: Here Ken reveals the remarkable story of a unique pen-and-ink sketch of Charles Dickens and friends on a night out in Broadstairs, the mysterious donor who left it at the town’s Dickens House \(now a museum) and its subsequent theft and miraculous \(sort of) restoration.
 author: Ken
 date: 2026-11-26
 categories: [ Broadstairs ]
@@ -21,9 +21,7 @@ Writing in the Englishwoman’s Domestic Magazine in 1871, Eleanor said: ‘At l
 
 After marrying naval officer Edward Christian in 1842, Eleanor pursued a career in art and achieved the distinction of having ten of her portraits hung at the Royal Academy. 
 
-Fast forward to March 1959 – nearly 120 years after Dickens made his Broadstairs pun. 
-
-Miss Gladys Waterer, secretary of the Broadstairs Dickens Fellowship and founder of the town’s Dickens Festival, was being interviewed by the Thanet Times about how her home had become Dickens’ inspiration for Betsey Trotwood’s cottage in David Copperfield. The reporter wrote: ‘Miss Waterer told me she often receives gifts of old prints and relics of Dickens from strangers. She showed me one picture that had been pushed into her hands as she stood at her front door, with the explanation it came from a Mr Abbott. When Miss Waterer unwrapped it she found a drawing of a group of strollers, one evidently being Dickens and another with a wide grin on his face.’ 
+Fast forward to March 1959 – nearly 120 years after Dickens made his Broadstairs pun. Miss Gladys Waterer, secretary of the Broadstairs Dickens Fellowship and founder of the town’s Dickens Festival, was being interviewed by the Thanet Times about how her home had become Dickens’ inspiration for Betsey Trotwood’s cottage in David Copperfield. The reporter wrote: ‘Miss Waterer told me she often receives gifts of old prints and relics of Dickens from strangers. She showed me one picture that had been pushed into her hands as she stood at her front door, with the explanation it came from a Mr Abbott. When Miss Waterer unwrapped it she found a drawing of a group of strollers, one evidently being Dickens and another with a wide grin on his face.’ 
 
 Miss Waterer went on to tell the journalist the previously unknown sketch portrayed the ‘broad stares’ incident and that it bore the signature of its artist . . . Eleanor Christian, otherwise Miss Eleanor Picken, our young diarist from the 1840 holiday. So not only had Eleanor left a written account of the Ranelagh Gardens confrontation, she had also drawn the scene for posterity. Where the picture had lain for so many years, we will never know but here it was turning up in Broadstairs all those years later. 
 
