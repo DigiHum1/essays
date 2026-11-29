@@ -1,7 +1,7 @@
 ---
 title: Boz in Broadstairs
 description: Appeared in Broadstairs Dickens Fellowship September 2019 newsletter.
-author: Ken
+author: Ken Nickoll
 date: 2026-11-27
 categories: [ Broadstairs ]
 tags: [ Broadstairs, Dickens ]
@@ -28,8 +28,8 @@ Dickens is equally as dismissive: ‘Like him? Not at all. He is a dreadful old 
 
 **References**
 
-[ref1]. Essay 'Coleridge and Wordsworth in the South-East of England', The Coleridge Bulletin, Winter 2006, page 42.
-[ref2]. Essay 'Some Particulars of the Life of Samuel Rogers' by his nephew Samuel Sharpe appeared in The Poetical Works of Samuel Rogers, 1869.
-[ref3]. Stories appeared in five newspapers in 1837: The Examiner, Sept 3, page 7: Morning Advertiser, Sept 11, page 3; Morning Post, Sept 11, page 3; Windsor & Eton Express, Sept 16, page 3; Kentish Gazette, Sept 19, page 3.
+[ref1]. Essay 'Coleridge and Wordsworth in the South-East of England', _The Coleridge Bulletin_, Winter 2006, page 42.
+[ref2]. Essay 'Some Particulars of the Life of Samuel Rogers' by his nephew Samuel Sharpe appeared in _The Poetical Works of Samuel Rogers_, 1869.
+[ref3]. Stories appeared in five newspapers in 1837: _The Examiner_, Sept 3, p. 7: _Morning Advertiser_, Sept 11, p. 3; _Morning Post_, Sept 11, p. 3; _Windsor & Eton Express_, Sept 16, p. 3; _Kentish Gazette_, Sept 19, p. 3.
 [ref4]. Coleridge and Wordsworth in the South-East of England (see above).
-[ref5]. The Life of Charles Dickens, by R Shelton Mackenzie, 1870, page 243.
+[ref5]. Mackenzie, R Shelton. _The Life of Charles Dickens_, 1870, p. 243.
